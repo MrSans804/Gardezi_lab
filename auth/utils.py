@@ -6,7 +6,11 @@ SECRET_KEY = "supersecretkey"  # ⚠️ .env me rakho in production
 ALGORITHM = "HS256"
 ACCESS_TOKEN_EXPIRE_MINUTES = 30
 
+# Password hashing context
 pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto")
+
+# Default password for company/users if not provided
+DEFAULT_PASSWORD = "changeme123"
 
 def hash_password(password: str) -> str:
     return pwd_context.hash(password)

@@ -10,7 +10,7 @@ router = APIRouter(prefix="/auth", tags=["Authentication"])
 # ✅ Hardcoded users list
 USERS_TO_CREATE = [
     ("Murtaza", "murtaza1272"),
-    ("alice", "alicepass"),
+    ("Khizer", "khizer123"),
     
     # Add/edit as needed
 ]

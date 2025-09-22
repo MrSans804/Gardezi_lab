@@ -17,6 +17,10 @@ from routes.bank_accounts import bank_accounts
 from routes.auth import auth
 from sqlalchemy.ext.asyncio import AsyncSession
 from routes.auth.auth import router as auth_router, sync_users
+from routes.company import company
+from routes.package import package
+from routes.test_to_package import test_to_package
+from routes.patient_entry import patient_entry
 
 # from routes.auth import sync_users
 
@@ -58,6 +62,10 @@ app.include_router(account_department_user.router)
 app.include_router(manager_accounts.router)
 app.include_router(bank_accounts.router)
 app.include_router(auth.router)
+app.include_router(company.router)
+app.include_router(package.router)
+app.include_router(test_to_package.router)
+app.include_router(patient_entry.router)
 
 
 # # main.py
